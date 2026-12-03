@@ -28,9 +28,6 @@
     <a href="https://www.credly.com/badges/0855ecd8-70c4-4128-9ddd-e617c375b955">
       <img src="https://images.credly.com/size/80x80/images/cd6c6449-6814-4613-a2d3-13cf4ac5be4f/image.png" alt="Kubestronaut" width="80" height="80">
     </a>
-    <a href="https://www.credly.com/badges/de38aaa6-58c7-4d52-9013-7d7041244773">
-      <img src="https://images.credly.com/size/80x80/images/a08cf90b-9838-4f6c-82bd-8db85fb89dd5/blob" alt="AWS Educate Getting Started with Databases - Training Badge" width="80" height="80">
-    </a>
     <a href="https://www.credly.com/badges/b60a7e6b-cbf9-441a-8e77-bdbf6b813a15">
       <img src="https://images.credly.com/size/80x80/images/cc8adc83-1dc6-4d57-8e20-22171247e052/blob" alt="CKAD: Certified Kubernetes Application Developer" width="80" height="80">
     </a>
@@ -42,9 +39,6 @@
     </a>
     <a href="https://www.credly.com/badges/8a0de1b3-b94b-49ce-84b9-5ddd516f09a9">
       <img src="https://images.credly.com/size/80x80/images/8b8ed108-e77d-4396-ac59-2504583b9d54/cka_from_cncfsite__281_29.png" alt="CKA: Certified Kubernetes Administrator" width="80" height="80">
-    </a>
-    <a href="https://www.credly.com/badges/a4dc5b8e-38f5-4007-89fd-e6ef3f699f65">
-      <img src="https://images.credly.com/size/80x80/images/97a95d07-04c3-4afb-952a-6bcf46ddb87e/blob" alt="LFS101: Introduction to Linux" width="80" height="80">
     </a>
     <a href="https://www.credly.com/badges/f9156b0c-75f9-4486-851e-ab033b109a6d">
       <img src="https://images.credly.com/size/80x80/images/f28f1d88-428a-47f6-95b5-7da1dd6c1000/KCNA_badge.png" alt="KCNA: Kubernetes and Cloud Native Associate" width="80" height="80">
